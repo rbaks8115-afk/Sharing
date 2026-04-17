@@ -1,0 +1,1 @@
+# ChannelLaw Studio ReleasesnAuto-generated release channel. Installers published via electron-builder.
